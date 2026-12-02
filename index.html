@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en" class="lenis lenis-smooth">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stackroom — Websites, Branding, Marketing &amp; Strategy Studio</title>
+  <meta name="description"
+    content="Stackroom builds high-converting websites, brand &amp; logo identities, digital marketing systems, and business strategies." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap" rel="stylesheet" />
+  <link href="styles.css" rel="stylesheet" />
+  <link href="assets/stackroom-logo.svg" rel="shortcut icon" type="image/svg+xml" />
+</head>
+
+<body>
+  <div class="page-transition" id="page-transition" aria-hidden="true"></div>
+
+  <!-- Fixed Header -->
+  <header class="wf-header" id="wf-header">
+    <a href="index.html" class="wf-logo-link" aria-label="Stackroom Home">
+      <img src="assets/stackroom-logo.svg" alt="Stackroom" class="wf-logo-svg" />
+    </a>
+
+    <div class="wf-header-right">
+      <nav class="wf-nav-desktop" aria-label="Primary Navigation">
+        <a href="work.html">Work</a>
+        <a href="services.html">Services</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <button type="button" class="wf-menu-pill" id="wf-open-menu">
+        <span>Menu</span>
+        <span>=</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Fullscreen #f1f0eb Paper Diagonal Menu -->
+  <aside class="wf-menu-overlay" id="wf-menu-overlay" aria-hidden="true">
+    <div class="wf-menu-top">
+      <img src="assets/stackroom-logo.svg" alt="Stackroom" />
+      <button type="button" class="wf-menu-close" id="wf-close-menu" aria-label="Close Menu">×</button>
+    </div>
+
+    <nav class="wf-menu-primary" aria-label="Fullscreen Menu">
+      <a href="index.html">HOME</a>
+      <a href="work.html">WORK</a>
+      <a href="services.html">SERVICES</a>
+      <a href="about.html">ABOUT US</a>
+      <a href="contact.html">CONTACT</a>
+    </nav>
+
+    <div class="wf-menu-bottom">
+      <div class="wf-menu-links-sec">
+        <a href="mailto:hello@stackroom.dev">hello@stackroom.dev</a>
+        <a href="services.html">Web · Branding · Marketing · Strategy</a>
+      </div>
+      <a href="contact.html" class="btn-pill-dark">Book Strategy Call →</a>
+    </div>
+  </aside>
+
+  <main>
+    <!-- 1. HERO + INTEGRATED TILTED REEL EXPANSION -->
+    <section class="section-hero" id="hero-section" data-bg="#FFFFFF" data-fg="#000000" data-muted="#4B5563">
+      <div class="hero-stage-inner">
+        <div class="hero-deck-4" id="hero-deck-4" aria-hidden="true">
+          <div class="hero-mini-card hc-4"><img src="assets/generated/marketing-growth.jpg" alt="" /></div>
+          <div class="hero-mini-card hc-3"><img src="assets/generated/brand-strategy.jpg" alt="" /></div>
+          <div class="hero-mini-card hc-2"><img src="assets/generated/work-showcase.jpg" alt="" /></div>
+          <div class="hero-mini-card hc-1" id="hero-main-card">
+            <img src="assets/generated/studio-hero.jpg" alt="Stackroom Showreel" />
+            <canvas id="reel-motion-canvas" aria-hidden="true"></canvas>
+          </div>
+        </div>
+
+        <div class="hero-stagger">
+          <div class="hero-row-1 gs-reveal scrub-hero-left">WE <span class="text-green">SCALE</span></div>
+          <div class="hero-row-2 gs-reveal scrub-hero-right">YOUR</div>
+          <div class="hero-row-3 gs-reveal scrub-hero-left">BUSINESS.</div>
+        </div>
+      </div>
+
+      <div class="hero-bottom-bar">
+        <p class="hero-value-prop">
+          We bring your online presence up to the level of your company: websites, logos, marketing &amp; business strategy that win clients.
+        </p>
+        <div class="hero-ctas">
+          <a href="contact.html" class="btn-pill-white">Book a strategy call →</a>
+          <a href="work.html" class="btn-pill-outline">▶ Explore our work</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. EXPANDED SHOWREEL & MARQUEE -->
+    <section class="section-reel" data-bg="#000000" data-fg="#FFFFFF" data-muted="#D1D5DB">
+      <div class="reel-frame" id="reel-frame">
+        <img src="assets/generated/studio-hero.jpg" alt="Stackroom Studio Showcase" class="reel-bg-img" />
+        <div class="reel-overlay">
+          <span class="reel-tag">STACKROOM STUDIO · 2026</span>
+          <h2 class="reel-heading">Websites, Branding &amp; Growth Built Under One Roof.</h2>
+        </div>
+      </div>
+
+      <div class="client-marquee-wrap">
+        <span class="client-marquee-label">STACKROOM · FULL-SPECTRUM DIGITAL STUDIO</span>
+        <div class="client-marquee">
+          <div class="cm-track">
+            <span>WEBSITE DEVELOPMENT</span><em>·</em>
+            <span>LOGO &amp; BRAND DESIGN</span><em>·</em>
+            <span>DIGITAL MARKETING</span><em>·</em>
+            <span>BUSINESS STRATEGY</span><em>·</em>
+            <span>WEBSITE DEVELOPMENT</span><em>·</em>
+            <span>LOGO &amp; BRAND DESIGN</span><em>·</em>
+            <span>DIGITAL MARKETING</span><em>·</em>
+            <span>BUSINESS STRATEGY</span><em>·</em>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. WARM BONE PAPER — STICKY HORIZONTAL SHOWCASE -->
+    <section class="section-paper section-h-work" id="h-work-section" data-bg="#FFFFFF" data-fg="#000000" data-muted="#4B5563">
+      <div class="h-work-sticky">
+        <div class="already-grid">
+          <div class="already-left">
+            <h2 class="already-title">Already<br />shipped.</h2>
+            <p class="already-sub">Four live client projects, and what we engineered for each.</p>
+            <a href="work.html" class="btn-pill-dark">View all projects →</a>
+          </div>
+
+          <div class="h-track-viewport">
+            <div class="h-track" id="h-work-track">
+              <a href="https://www.cgvvm.com/" target="_blank" rel="noopener noreferrer" class="h-slide">
+                <div class="h-slide-media">
+                  <img src="assets/generated/work-cgvvm.jpg" alt="CGVVM College Portal" />
+                  <span class="stamp-badge stamp-br">SHIPPED.</span>
+                </div>
+                <div class="h-slide-row">
+                  <div>
+                    <h3>CGVVM College</h3>
+                    <span class="h-slide-cat">WEB DESIGN · ACADEMIC PORTAL</span>
+                  </div>
+                  <p>NAAC-accredited campus portal for NEP programs &amp; mobile access.</p>
+                </div>
+              </a>
+
+              <a href="https://www.homecare-online.com/" target="_blank" rel="noopener noreferrer" class="h-slide">
+                <div class="h-slide-media">
+                  <img src="assets/generated/work-homecare.jpg" alt="HomeCare Online Platform" />
+                  <span class="stamp-badge stamp-br">SHIPPED.</span>
+                </div>
+                <div class="h-slide-row">
+                  <div>
+                    <h3>HomeCare Online</h3>
+                    <span class="h-slide-cat">PLATFORM · BOOKING UX</span>
+                  </div>
+                  <p>On-demand home services connecting households with verified technicians.</p>
+                </div>
+              </a>
+
+              <a href="https://ashirwaad-stones.vercel.app/" target="_blank" rel="noopener noreferrer" class="h-slide">
+                <div class="h-slide-media">
+                  <img src="assets/generated/work-ashirwaad.jpg" alt="Ashirwaad Stones Showroom" />
+                  <span class="stamp-badge stamp-br">SHIPPED.</span>
+                </div>
+                <div class="h-slide-row">
+                  <div>
+                    <h3>Ashirwaad Stones</h3>
+                    <span class="h-slide-cat">BRANDING · EDGE SHOWROOM</span>
+                  </div>
+                  <p>Natural stone &amp; granite showroom engineered for instant edge loading.</p>
+                </div>
+              </a>
+
+              <a href="https://rednewsbharat.live/" target="_blank" rel="noopener noreferrer" class="h-slide">
+                <div class="h-slide-media">
+                  <img src="assets/generated/work-rednews.jpg" alt="Red News Bharat Portal" />
+                  <span class="stamp-badge stamp-br">SHIPPED.</span>
+                </div>
+                <div class="h-slide-row">
+                  <div>
+                    <h3>Red News Bharat</h3>
+                    <span class="h-slide-cat">DIGITAL MEDIA · NEWS CMS</span>
+                  </div>
+                  <p>Live Hindi newsroom engineered for breaking updates &amp; SEO reach.</p>
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="h-progress-wrap" aria-hidden="true">
+          <div class="h-progress-bar" id="h-progress-bar"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. WHAT WE DO — CONTINUOUS SCROLL 3D GLASS FRAME + PAPER STORM -->
+    <section class="section-services-hub" id="services-smoke-section" data-bg="#000000" data-fg="#FFFFFF" data-muted="#D1D5DB">
+      <div class="storm-glass-sticky" id="storm-glass-overlay">
+        <div class="glass-pane-sheen" aria-hidden="true"></div>
+        <canvas id="section-smoke-canvas" aria-hidden="true"></canvas>
+        <canvas id="paper-storm-canvas" aria-hidden="true"></canvas>
+
+        <div class="hub-inner" id="hub-inner">
+          <div class="hub-header" id="mist-header" style="margin-bottom: 24px;">
+            <span class="kicker-label">WHAT WE DO</span>
+            <h2 class="mist-reveal-title" id="mist-reveal-title">
+              Beyond Digital, We build Growth
+            </h2>
+          </div>
+
+          <div class="know-cta-wrap" id="know-cta-wrap">
+            <button type="button" class="btn-pill-white btn-know" id="i-want-to-know-btn">
+              <span>I want to know</span>
+              <span>↓</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="stuck-papers-grid" id="stuck-papers-grid">
+          <a href="services.html#web" class="stuck-paper p-1">
+            <span class="sp-num">01 / ENGINEERING</span>
+            <h3>Website Development</h3>
+            <p>Custom websites, institutional portals, and full-stack platforms built for speed, motion, and conversion.</p>
+            <span class="sp-link">Explore Service →</span>
+          </a>
+
+          <a href="services.html#logo" class="stuck-paper p-2">
+            <span class="sp-num">02 / IDENTITY</span>
+            <h3>Logo &amp; Brand Design</h3>
+            <p>Distinctive logos, typography systems, and visual guidelines that make your business unforgettable.</p>
+            <span class="sp-link">Explore Service →</span>
+          </a>
+
+          <a href="services.html#marketing" class="stuck-paper p-3">
+            <span class="sp-num">03 / GROWTH</span>
+            <h3>Digital Marketing</h3>
+            <p>SEO, performance campaigns, and content funnels engineered to bring qualified leads consistently.</p>
+            <span class="sp-link">Explore Service →</span>
+          </a>
+
+          <a href="services.html#strategy" class="stuck-paper p-4">
+            <span class="sp-num">04 / CONSULTING</span>
+            <h3>Business Strategy</h3>
+            <p>Market positioning, digital roadmaps, and conversion architecture that align tech with revenue.</p>
+            <span class="sp-link">Explore Service →</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. STACKROOM STUDIO PILLARS & PROMISE SWITCHER -->
+    <section class="section-quote" data-bg="#FFFFFF" data-fg="#000000" data-muted="#4B5563">
+      <canvas id="quote-smoke-canvas" aria-hidden="true"></canvas>
+      <span class="quote-ghost-index" id="q-ghost-index" aria-hidden="true">01</span>
+      <div class="quote-top">
+        <div class="quote-nav">
+          <button type="button" class="q-arrow" id="q-prev" aria-label="Previous pillar">←</button>
+          <button type="button" class="q-arrow" id="q-next" aria-label="Next pillar">→</button>
+        </div>
+        <a href="about.html" class="quote-view-link" id="q-link">About Stackroom →</a>
+      </div>
+
+      <blockquote class="quote-text" id="q-text">
+        "At Stackroom, we don't just ship websites—we engineer brand identities, growth marketing, and business strategies under one roof."
+      </blockquote>
+
+      <div class="quote-author">
+        <strong id="q-name">Stackroom Studio Standard</strong>
+        <span id="q-role">01 / Web · Brand · Marketing · Strategy</span>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="wf-footer" data-bg="#000000" data-fg="#FFFFFF" data-muted="#D1D5DB">
+    <div class="footer-cta-block">
+      <h2>Ready to scale? Time to close the gap.</h2>
+      <a href="contact.html" class="btn-pill-white">Start a Project →</a>
+    </div>
+
+    <div class="footer-cols">
+      <div>
+        <span class="footer-col-title">Pages</span>
+        <div class="footer-col-links">
+          <a href="index.html">Home</a>
+          <a href="work.html">Work</a>
+          <a href="services.html">Services</a>
+          <a href="about.html">About Us</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </div>
+
+      <div>
+        <span class="footer-col-title">Services</span>
+        <div class="footer-col-links">
+          <a href="services.html#web">Website Development</a>
+          <a href="services.html#marketing">Digital Marketing</a>
+          <a href="services.html#logo">Logo &amp; Brand Design</a>
+          <a href="services.html#strategy">Business Strategy</a>
+        </div>
+      </div>
+
+      <div>
+        <span class="footer-col-title">Stackroom</span>
+        <div class="footer-col-links">
+          <a href="about.html">Our Studio</a>
+          <a href="work.html">Selected Work [04]</a>
+          <a href="services.html">Capabilities</a>
+          <a href="contact.html">Book a Call</a>
+        </div>
+      </div>
+
+      <div>
+        <span class="footer-col-title">Contact</span>
+        <div class="footer-col-links">
+          <a href="mailto:hello@stackroom.dev">hello@stackroom.dev</a>
+          <a href="contact.html">Book Strategy Call →</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-wordmark-crop">STACKROOM</div>
+  </footer>
+
+  <script src="https://unpkg.com/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+  <script src="https://unpkg.com/three@0.160.0/build/three.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="index.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Us — Stackroom Studio</title>
+  <meta name="description" content="Learn about Stackroom Studio—our story, team philosophy, and how we build websites, brands, and growth systems." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap" rel="stylesheet" />
+  <link href="styles.css" rel="stylesheet" />
+  <link href="assets/stackroom-logo.svg" rel="shortcut icon" type="image/svg+xml" />
+</head>
+
+<body>
+  <div class="page-transition" id="page-transition" aria-hidden="true"></div>
+  <header class="wf-header" id="wf-header">
+    <a href="index.html" class="wf-logo-link"><img src="assets/stackroom-logo.svg" alt="Stackroom" class="wf-logo-svg" /></a>
+    <div class="wf-header-right">
+      <nav class="wf-nav-desktop">
+        <a href="work.html">Work</a>
+        <a href="services.html">Services</a>
+        <a href="about.html" class="is-active">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <button type="button" class="wf-menu-pill" id="wf-open-menu"><span>Menu</span><span>=</span></button>
+    </div>
+  </header>
+
+  <aside class="wf-menu-overlay" id="wf-menu-overlay" aria-hidden="true">
+    <div class="wf-menu-top">
+      <img src="assets/stackroom-logo.svg" alt="Stackroom" />
+      <button type="button" class="wf-menu-close" id="wf-close-menu">×</button>
+    </div>
+    <nav class="wf-menu-primary">
+      <a href="index.html">HOME</a>
+      <a href="work.html">WORK</a>
+      <a href="services.html">SERVICES</a>
+      <a href="about.html">ABOUT US</a>
+      <a href="contact.html">CONTACT</a>
+    </nav>
+    <div class="wf-menu-bottom">
+      <div class="wf-menu-links-sec"><a href="mailto:hello@stackroom.dev">hello@stackroom.dev</a></div>
+      <a href="contact.html" class="btn-pill-dark">Book Strategy Call →</a>
+    </div>
+  </aside>
+
+  <main>
+    <section class="section-hero" style="min-height: 75vh;" data-bg="#FFFFFF" data-fg="#000000" data-muted="#4B5563">
+      <div class="hero-stagger">
+        <div class="hero-row-1 gs-reveal">BUILT</div>
+        <div class="hero-row-2 gs-reveal">
+          <span>WITH</span>
+          <div class="hero-reel-box"><img src="assets/generated/studio-hero.jpg" alt="Stackroom Studio" /></div>
+        </div>
+        <div class="hero-row-3 gs-reveal">PURPOSE.</div>
+      </div>
+      <div class="hero-bottom-bar">
+        <p class="hero-value-prop">Stackroom is a multidisciplinary agency uniting <span class="hl-ink">web developers, brand designers, marketers, and business strategists</span>.</p>
+        <div class="hero-ctas">
+          <a href="contact.html" class="btn-pill-white">Work With Us →</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-paper" data-bg="#FFFFFF" data-fg="#000000" data-muted="#4B5563">
+      <div class="paper-split">
+        <div>
+          <span class="kicker-label">WHO WE ARE</span>
+          <h2 class="paper-h2">You sit at the table with the <span class="hl-signal">builders.</span></h2>
+        </div>
+        <div>
+          <p class="paper-copy">
+            <span class="hl-ink">No middlemen, no bloated agency layers.</span> When you work with Stackroom, you collaborate <span class="hl-signal">directly</span> with the engineers, brand designers, and strategists <span class="hl-ink">shipping your product.</span>
+          </p>
+          <p class="paper-copy">
+            From accredited colleges like CGVVM and local service platforms like HomeCare Online to architectural showrooms like Ashirwaad Stones and live newsrooms like Red News Bharat, we build <span class="hl-signal">digital foundations that last.</span>
+          </p>
+          <a href="work.html" class="btn-pill-dark">Explore Our Work →</a>
+        </div>
+      </div>
+
+      <div class="case-strip">
+        <div class="wf-case-card">
+          <div>
+            <span class="case-card-meta">01 · ENGINEERING FIRST</span>
+            <h3 class="case-card-title">Speed &amp; Clean Code</h3>
+            <p class="case-card-desc">Every website is engineered for fast first paint, mobile ergonomics, and <span class="hl-ink">zero template bloat</span>.</p>
+          </div>
+        </div>
+        <div class="wf-case-card">
+          <div>
+            <span class="case-card-meta">02 · STRATEGY LED</span>
+            <h3 class="case-card-title">Built For ROI</h3>
+            <p class="case-card-desc">Design, marketing, and business strategy work together so your digital presence brings <span class="hl-signal">real enquiries</span>.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wf-footer" data-bg="#000000" data-fg="#FFFFFF" data-muted="#D1D5DB">
+    <div class="footer-cta-block">
+      <h2>Let's shape your next chapter.</h2>
+      <a href="contact.html" class="btn-pill-white">Start a Conversation →</a>
+    </div>
+    <div class="footer-wordmark-crop">STACKROOM</div>
+  </footer>
+
+  <script src="https://unpkg.com/three@0.160.0/build/three.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="index.js"></script>
+</body>
+
+</html>

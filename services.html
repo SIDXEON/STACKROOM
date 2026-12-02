@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Services — Stackroom Studio</title>
+  <meta name="description" content="Website development, digital marketing, logo & brand design, and business strategy by Stackroom." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap" rel="stylesheet" />
+  <link href="styles.css" rel="stylesheet" />
+  <link href="assets/stackroom-logo.svg" rel="shortcut icon" type="image/svg+xml" />
+</head>
+
+<body>
+  <div class="page-transition" id="page-transition" aria-hidden="true"></div>
+  <header class="wf-header" id="wf-header">
+    <a href="index.html" class="wf-logo-link"><img src="assets/stackroom-logo.svg" alt="Stackroom" class="wf-logo-svg" /></a>
+    <div class="wf-header-right">
+      <nav class="wf-nav-desktop">
+        <a href="work.html">Work</a>
+        <a href="services.html" class="is-active">Services</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <button type="button" class="wf-menu-pill" id="wf-open-menu"><span>Menu</span><span>=</span></button>
+    </div>
+  </header>
+
+  <aside class="wf-menu-overlay" id="wf-menu-overlay" aria-hidden="true">
+    <div class="wf-menu-top">
+      <img src="assets/stackroom-logo.svg" alt="Stackroom" />
+      <button type="button" class="wf-menu-close" id="wf-close-menu">×</button>
+    </div>
+    <nav class="wf-menu-primary">
+      <a href="index.html">HOME</a>
+      <a href="work.html">WORK</a>
+      <a href="services.html">SERVICES</a>
+      <a href="about.html">ABOUT US</a>
+      <a href="contact.html">CONTACT</a>
+    </nav>
+    <div class="wf-menu-bottom">
+      <div class="wf-menu-links-sec"><a href="mailto:hello@stackroom.dev">hello@stackroom.dev</a></div>
+      <a href="contact.html" class="btn-pill-dark">Book Strategy Call →</a>
+    </div>
+  </aside>
+
+  <main>
+    <section class="section-hero" style="min-height: 75vh;" data-bg="#FFFFFF" data-fg="#000000" data-muted="#4B5563">
+      <div class="hero-stagger">
+        <div class="hero-row-1 gs-reveal">DESIGN</div>
+        <div class="hero-row-2 gs-reveal">
+          <span>CODE</span>
+          <div class="hero-reel-box"><img src="assets/generated/marketing-growth.jpg" alt="Growth & Strategy" /></div>
+        </div>
+        <div class="hero-row-3 gs-reveal">GROWTH.</div>
+      </div>
+      <div class="hero-bottom-bar">
+        <p class="hero-value-prop">From logo &amp; brand identity to custom websites, marketing funnels, and business strategy—everything built to scale together.</p>
+        <div class="hero-ctas">
+          <a href="contact.html" class="btn-pill-white">Start a Project →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4 CORE SERVICE DEEP DIVES -->
+    <section class="section-paper" id="web" data-bg="#000000" data-fg="#FFFFFF" data-muted="#D1D5DB">
+      <div class="paper-split" style="align-items: center;">
+        <div>
+          <span class="kicker-label">01 / WEBSITE DEVELOPMENT</span>
+          <h2 class="paper-h2">Custom Websites That Convert.</h2>
+          <p class="paper-copy" style="margin-top: 16px;">
+            We engineer fast, responsive websites, college portals, service marketplaces, and digital newsrooms with modern frontend motion and clean architecture—no sluggish templates.
+          </p>
+          <a href="work.html" class="btn-pill-dark">See Live Websites →</a>
+        </div>
+        <div>
+          <img src="assets/generated/work-showcase.jpg" alt="Custom Web Development" style="border-radius: 0; border: 2px solid currentColor;" />
+        </div>
+      </div>
+    </section>
+
+    <section class="section-services-hub" id="logo" style="height:auto;padding:clamp(64px,9vw,120px) var(--gutter);" data-bg="#FFFFFF" data-fg="#000000" data-muted="#4B5563">
+      <div class="paper-split" style="align-items: center;">
+        <div>
+          <img src="assets/generated/brand-strategy.jpg" alt="Logo & Brand Identity Design" style="border-radius: 0; border: 2px solid currentColor;" />
+        </div>
+        <div>
+          <span class="kicker-label">02 / LOGO &amp; BRAND DESIGN</span>
+          <h2 class="paper-h2">Logos &amp; Identities People Remember.</h2>
+          <p class="paper-copy" style="margin-top: 16px;">
+            Your logo is the anchor of your brand. We craft geometric wordmarks, custom SVG emblems, color systems, typography pairings, and complete brand guidelines.
+          </p>
+          <a href="contact.html" class="btn-pill-white">Design My Brand →</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-paper" id="marketing" data-bg="#000000" data-fg="#FFFFFF" data-muted="#D1D5DB">
+      <div class="paper-split" style="align-items: center;">
+        <div>
+          <span class="kicker-label">03 / DIGITAL MARKETING</span>
+          <h2 class="paper-h2">Traffic, SEO &amp; Lead Generation.</h2>
+          <p class="paper-copy" style="margin-top: 16px;">
+            A great website needs eyeballs. We run technical SEO, Google &amp; Meta performance campaigns, content funnels, and conversion rate optimization to bring real enquiries.
+          </p>
+          <a href="contact.html" class="btn-pill-dark">Grow My Traffic →</a>
+        </div>
+        <div>
+          <img src="assets/generated/marketing-growth.jpg" alt="Digital Marketing & SEO" style="border-radius: 0; border: 2px solid currentColor;" />
+        </div>
+      </div>
+    </section>
+
+    <section class="section-services-hub" id="strategy" style="height:auto;padding:clamp(64px,9vw,120px) var(--gutter);" data-bg="#FFFFFF" data-fg="#000000" data-muted="#4B5563">
+      <div class="paper-split" style="align-items: center; margin-bottom: 0;">
+        <div>
+          <img src="assets/generated/studio-hero.jpg" alt="Business Strategy Consulting" style="border-radius: 0; border: 2px solid currentColor;" />
+        </div>
+        <div>
+          <span class="kicker-label">04 / BUSINESS STRATEGY</span>
+          <h2 class="paper-h2">Clear Positioning &amp; Digital Roadmaps.</h2>
+          <p class="paper-copy" style="margin-top: 16px;">
+            Before writing code or running ads, we help founders define their market positioning, pricing tiers, customer journey, and scalable digital growth plan.
+          </p>
+          <a href="contact.html" class="btn-pill-white">Book Strategy Call →</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wf-footer" data-bg="#000000" data-fg="#FFFFFF" data-muted="#D1D5DB">
+    <div class="footer-cta-block">
+      <h2>Need web, branding, marketing, or strategy?</h2>
+      <a href="contact.html" class="btn-pill-white">Let's Talk →</a>
+    </div>
+    <div class="footer-wordmark-crop">STACKROOM</div>
+  </footer>
+
+  <script src="https://unpkg.com/three@0.160.0/build/three.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="index.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Stackroom Studio</title>
+  <meta name="description" content="Start a project with Stackroom — Website Development, Logo Design, Marketing, or Business Strategy." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap" rel="stylesheet" />
+  <link href="styles.css" rel="stylesheet" />
+  <link href="assets/stackroom-logo.svg" rel="shortcut icon" type="image/svg+xml" />
+</head>
+
+<body>
+  <div class="page-transition" id="page-transition" aria-hidden="true"></div>
+  <header class="wf-header" id="wf-header">
+    <a href="index.html" class="wf-logo-link"><img src="assets/stackroom-logo.svg" alt="Stackroom" class="wf-logo-svg" /></a>
+    <div class="wf-header-right">
+      <nav class="wf-nav-desktop">
+        <a href="work.html">Work</a>
+        <a href="services.html">Services</a>
+        <a href="about.html">About</a>
+        <a href="contact.html" class="is-active">Contact</a>
+      </nav>
+      <button type="button" class="wf-menu-pill" id="wf-open-menu"><span>Menu</span><span>=</span></button>
+    </div>
+  </header>
+
+  <aside class="wf-menu-overlay" id="wf-menu-overlay" aria-hidden="true">
+    <div class="wf-menu-top">
+      <img src="assets/stackroom-logo.svg" alt="Stackroom" />
+      <button type="button" class="wf-menu-close" id="wf-close-menu">×</button>
+    </div>
+    <nav class="wf-menu-primary">
+      <a href="index.html">HOME</a>
+      <a href="work.html">WORK</a>
+      <a href="services.html">SERVICES</a>
+      <a href="about.html">ABOUT US</a>
+      <a href="contact.html">CONTACT</a>
+    </nav>
+    <div class="wf-menu-bottom">
+      <div class="wf-menu-links-sec"><a href="mailto:hello@stackroom.dev">hello@stackroom.dev</a></div>
+      <a href="contact.html" class="btn-pill-dark">Book Strategy Call →</a>
+    </div>
+  </aside>
+
+  <main>
+    <section class="section-hero" style="min-height: auto; padding-top: 7.5rem; padding-bottom: 4rem;" data-bg="#FFFFFF" data-fg="#000000" data-muted="#4B5563">
+      <div class="funnel-grid">
+        <!-- Left: Weflash-style Interactive Multi-Step Project Funnel -->
+        <form class="funnel-box" id="wf-contact-form">
+          <div>
+            <span class="kicker-label">START A PROJECT</span>
+            <h1 class="paper-h2" style="font-size: clamp(1.9rem, 3.4vw, 2.8rem);">What are we building together?</h1>
+          </div>
+
+          <div class="funnel-progress">
+            <div class="funnel-progress-bar" id="funnel-progress-bar"></div>
+          </div>
+
+          <div class="radio-list" id="funnel-service-list">
+            <button type="button" class="radio-pill active" data-svc="Website Development">Website Development</button>
+            <button type="button" class="radio-pill" data-svc="Logo & Brand Identity">Logo &amp; Brand Design</button>
+            <button type="button" class="radio-pill" data-svc="Digital Marketing">Digital Marketing</button>
+            <button type="button" class="radio-pill" data-svc="Business Strategy">Business Strategy</button>
+          </div>
+
+          <input type="text" class="wf-input" id="c-name" placeholder="Your Name / Company" required />
+          <input type="email" class="wf-input" id="c-email" placeholder="Your Email Address" required />
+          <textarea class="wf-textarea" id="c-msg" rows="4" placeholder="Tell us about your project, goals, or timeline..."></textarea>
+
+          <button type="submit" class="btn-pill-white" id="c-submit-btn">Send Project Inquiry →</button>
+        </form>
+
+        <!-- Right: Studio Guarantees & Live Proof -->
+        <div class="hub-col">
+          <div class="svc-card">
+            <span class="svc-num">RESPONSE TIME</span>
+            <h3>Within 24 Hours</h3>
+            <p>Direct reply from our studio founders—no automated bots, no generic sales decks.</p>
+          </div>
+
+          <div class="svc-card">
+            <span class="svc-num">DIRECT EMAIL</span>
+            <h3>hello@stackroom.dev</h3>
+            <p>Prefer email? Reach out directly with your brief or existing website link.</p>
+          </div>
+
+          <div class="visual-tile">
+            <img src="assets/generated/brand-strategy.jpg" alt="Stackroom Studio" />
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wf-footer" data-bg="#000000" data-fg="#FFFFFF" data-muted="#D1D5DB">
+    <div class="footer-wordmark-crop">STACKROOM</div>
+  </footer>
+
+  <script src="https://unpkg.com/three@0.160.0/build/three.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="index.js"></script>
+</body>
+
+</html>
